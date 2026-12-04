@@ -119,6 +119,21 @@ If you use greeninfer in research, please cite the software (a `CITATION.cff` is
 
 Built by Muhammad Ahmad Zia (University of Lahore), who researches energy-efficient inference for tree ensembles in e-commerce and health. Website: [ahmadzia.com](https://www.ahmadzia.com). MIT licensed.
 
+<!-- ahmadzia-links -->
+## Guide, help and author
+
+- **Full guide with examples and FAQs:** [www.ahmadzia.com/tools/greeninfer](https://www.ahmadzia.com/tools/greeninfer)
+- **Background reading:** [How much energy does an AI query use?](https://www.ahmadzia.com/blog/ai-energy-consumption-per-query)
+- **All 30 free tools and agent skills:** [ahmadzia.com/tools](https://www.ahmadzia.com/tools) · [ahmadzia.com/skills](https://www.ahmadzia.com/skills)
+- **Want it set up, fixed or tuned for your store?** [Book a free call](https://www.ahmadzia.com/contact)
+
+**Research behind this tool**
+
+- Bin-reduction GBDT training and inference energy on 100,000 drug reviews, JCBI 2026: [doi:10.56979/1102/2026/1477](https://doi.org/10.56979/1102/2026/1477)
+
+Built by **[Ahmad Zia](https://www.ahmadzia.com)** (Muhammad Ahmad Zia), an AI consultant for ecommerce since 2020 and green AI researcher at the University of Lahore. [Research](https://www.ahmadzia.com/research) · [Google Scholar](https://scholar.google.com/citations?user=sqjdX2EAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-3208-6246) · [LinkedIn](https://www.linkedin.com/in/muhammad-ahmadzia/) · [GitHub](https://github.com/MuhammadAhmadZia)
+<!-- /ahmadzia-links -->
+
 ## More green AI research tools
 
 - [green-ai-research-kit](https://github.com/MuhammadAhmadZia/green-ai-research-kit): Design, run and report green AI experiments that survive peer review

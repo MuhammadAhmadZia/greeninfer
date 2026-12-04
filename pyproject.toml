@@ -36,8 +36,13 @@ greeninfer = "greeninfer.cli:main"
 
 [project.urls]
 Homepage = "https://www.ahmadzia.com/tools/greeninfer"
+Documentation = "https://www.ahmadzia.com/tools/greeninfer"
 Source = "https://github.com/MuhammadAhmadZia/greeninfer"
 Issues = "https://github.com/MuhammadAhmadZia/greeninfer/issues"
+Changelog = "https://github.com/MuhammadAhmadZia/greeninfer/blob/main/CHANGELOG.md"
+Author = "https://www.ahmadzia.com"
+Research = "https://www.ahmadzia.com/research"
+
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/greeninfer"]
