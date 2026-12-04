@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "greeninfer"
+version = "0.1.0"
+description = "Measure latency, throughput, energy, CO2 and cost per prediction for gradient-boosted tree models (XGBoost, LightGBM, CatBoost, scikit-learn) and any model with a predict method."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Muhammad Ahmad Zia", email = "muhammad.zia@cs.uol.edu.pk" }]
+keywords = ["green-ai", "sustainable-ai", "inference", "energy", "carbon", "gbdt", "xgboost", "lightgbm", "catboost", "benchmark", "latency", "mlops"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: System :: Benchmark",
+]
+dependencies = ["numpy>=1.21"]
+
+[project.optional-dependencies]
+xgboost = ["xgboost>=1.7"]
+lightgbm = ["lightgbm>=3.3"]
+catboost = ["catboost>=1.1"]
+sklearn = ["scikit-learn>=1.0", "joblib>=1.1"]
+pandas = ["pandas>=1.3"]
+all = ["xgboost>=1.7", "lightgbm>=3.3", "catboost>=1.1", "scikit-learn>=1.0", "joblib>=1.1", "pandas>=1.3"]
+test = ["pytest>=7", "scikit-learn>=1.0"]
+
+[project.scripts]
+greeninfer = "greeninfer.cli:main"
+
+[project.urls]
+Homepage = "https://www.ahmadzia.com/tools/greeninfer"
+Source = "https://github.com/MuhammadAhmadZia/greeninfer"
+Issues = "https://github.com/MuhammadAhmadZia/greeninfer/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/greeninfer"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

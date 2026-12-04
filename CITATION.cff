@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "greeninfer: latency, energy, CO2 and cost per prediction for gradient-boosted tree models"
+version: 0.1.0
+license: MIT
+type: software
+authors:
+  - family-names: Zia
+    given-names: Muhammad Ahmad
+    affiliation: "Department of Computer Science & IT, The University of Lahore"
+    orcid: "https://orcid.org/0000-0002-3208-6246"
+repository-code: "https://github.com/MuhammadAhmadZia/ahmadzia-tools"
+url: "https://www.ahmadzia.com/tools/greeninfer"
+keywords:
+  - green AI
+  - inference energy
+  - gradient boosting
+  - XGBoost
+  - LightGBM
